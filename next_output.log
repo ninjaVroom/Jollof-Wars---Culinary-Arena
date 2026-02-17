@@ -1,0 +1,37 @@
+
+> next-app@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.4.11
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.0.2:3000
+   - Environments: .env
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+
+   We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+   The following mandatory changes were made to your tsconfig.json:
+
+	- jsx was set to preserve (next.js implements its own optimized jsx transform)
+
+ ✓ Ready in 2.3s
+ ○ Compiling / ...
+ ✓ Compiled / in 11.7s (850 modules)
+[⣷] Pulling schema from database...
+[2K[1G[✓] Pulling schema from database...
+[06:36:05] [33mWARN[39m: [36mNo email adapter provided. Email will be written to console. More info at https://payloadcms.com/docs/email/overview.[39m
+ GET / 200 in 19691ms
+ GET / 200 in 104ms
+ ○ Compiling /hq ...
+ ✓ Compiled /hq in 1241ms (835 modules)
+Generating import map
+ GET / 200 in 825ms
+ GET /hq 200 in 2176ms
+ ✓ Compiled in 224ms (241 modules)
+Generating import map
+ GET /hq 200 in 100ms
